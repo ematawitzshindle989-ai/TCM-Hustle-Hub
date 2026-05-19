@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Options - TCM Hustle Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">TCM <span>HUSTLE HUB</span></div>
+        <div class="nav-links">
+            <a href="main.html">Home</a>
+            <a href="student-options.html">Hire a Student</a>
+            <a href="main.html#">Offer a Service</a>
+            <a href="main.html#">About Us</a>
+            <a href="main.html#" style="color: #FFB300;">login</a>
+            <a href="main.html#" class="btn-register">register</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Choose Your <span>Student Talent</span></h1>
+        <p class="subtitle">Prototype-only flow: select a student option to continue.</p>
+    </section>
+
+    <section class="options-section">
+        <div class="options-grid">
+            <button class="option-card" onclick="chooseStudentOption('tcm')">
+                <h3>TCM Hustle HUB</h3>
+                <p>Prototype loop-back option — selecting this returns to the landing page.</p>
+            </button>
+            <button class="option-card" onclick="chooseStudentOption('brix')">
+                <h3>BRIX ALEG</h3>
+                <p>Continue to the next step in the prototype flow.</p>
+            </button>
+        </div>
+    </section>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCM Hustle Hub - Campus Micro-Freelancing</title>
+    <!-- Google Fonts for that clean look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">TCM <span>HUSTLE HUB</span></div>
+        <div class="nav-links">
+            <a href="#" onclick="navigateToStudentOptionsPage(event)">Hire a Student</a>
+            <a href="#">Offer a Service</a>
+            <a href="#">About Us</a>
+            <a href="#" style="color: #FFB300;">login</a>
+            <a href="#" class="btn-register">register</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Your Campus <span>Micro-Freelancing</span> Hub!</h1>
+        <p class="subtitle">Connecting campus creatives. Get paid for your multimedia skills, or find exactly the help you need.</p>
+
+        <!-- Search Bar -->
+        <div class="search-container">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="searchInput" class="search-input" placeholder="Try 'Video Editor' or 'Graphic Design'...">
+            <button class="btn-find" onclick="performSearch()">Find Talent</button>
+        </div>
+    </section>
+
+    <!-- Popular Search Section -->
+    <section class="popular-section">
+        <h2 class="section-title">Popular Search</h2>
+        
+        <div class="cards-container">
+            <!-- Card 1 -->
+            <div class="card">
+                <!-- Using placeholder images from Unsplash for demo purposes -->
+                <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44c?auto=format&fit=crop&w=400&q=80" alt="Video Editor" class="card-img">
+                <span class="tag">Video Editing</span>
+                <h3 class="card-title">Video Editor</h3>
+                <div class="card-footer">
+                    <span class="price">Starting at PHP 250</span>
+                    <span class="rating">★ 4.9</span>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1626785774573-4b799314346d?auto=format&fit=crop&w=400&q=80" alt="Graphic Design" class="card-img">
+                <span class="tag">Graphic Design</span>
+                <h3 class="card-title">Pubmats & Posters</h3>
+                <div class="card-footer">
+                    <span class="price">Starting at PHP 150</span>
+                    <span class="rating">★ 5.0</span>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=400&q=80" alt="Tech Writing" class="card-img">
+                <span class="tag">Copywriting</span>
+                <h3 class="card-title">Tech Writing</h3>
+                <div class="card-footer">
+                    <span class="price">Starting at PHP 200</span>
+                    <span class="rating">★ 4.8</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>
